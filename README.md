@@ -1,2 +1,2 @@
-# my-project
+# our-project
 for our project 
